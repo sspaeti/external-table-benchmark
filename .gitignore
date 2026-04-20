@@ -1,0 +1,18 @@
+data/
+
+# Data directories
+ducklake_data/
+iceberg_warehouse/
+meta_ice_warehouse/
+
+# Database and catalog files
+*.sqlite
+*.db
+*.duckdb
+
+# Data files
+*.csv
+*.parquet
+
+# Results
+results.json
